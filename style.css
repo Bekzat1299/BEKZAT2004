@@ -1,0 +1,33 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+}
+.form-section {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+.form {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  width: 90%;
+  max-width: 320px;
+}
+
+input, select, textarea {
+  padding: 10px;
+  border: 1px solid #f5eded;
+  border-radius: 5px;
+}
+button {
+  padding: 10px;
+  background:green(0, 0, 0, 0.301);
+  color: rgb(255, 255, 255);
+  border: none;
+  cursor: pointer;
+}
+button:hover {
+  background: gray;
+}
